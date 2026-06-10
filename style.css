@@ -1,0 +1,11 @@
+
+body{font-family:Arial,sans-serif;margin:0;line-height:1.6;color:#222}
+header{background:#2D1B46;color:white;padding:15px}
+nav a{color:white;margin-right:15px;text-decoration:none}
+.hero{padding:60px 20px;text-align:center;background:#f5f2fa}
+.btn{background:#D4A24C;color:#000;padding:12px 20px;text-decoration:none;border-radius:5px}
+.container{max-width:1100px;margin:auto;padding:20px}
+.card{border:1px solid #ddd;padding:15px;margin:10px;border-radius:8px}
+footer{background:#2D1B46;color:#fff;padding:20px;text-align:center;margin-top:40px}
+.services{display:flex;flex-wrap:wrap}
+.services .card{flex:1 1 250px}
